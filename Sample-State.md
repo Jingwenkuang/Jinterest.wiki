@@ -10,11 +10,6 @@
        location: "Seattle, WA",
        email: "summer@gmail.com",
        description: "Keep your passion up", 
-       boardIds: [1], 
-       pinIds: [11,12],  
-       follows: {
-         followers: [2, 5],
-         followings: [1, 6],
        } 
      },
      2: {
@@ -25,11 +20,6 @@
        location: "Orlando, FL",
        email: "icecream@gmail.com",
        description: "Everyday is a good day", 
-       boardIds: [1],
-       pinIds: [1,4],  
-       follows: {
-         followers: [1, 7],
-         followings: [1, 5],
        }          
      },
    },
@@ -39,8 +29,6 @@
        name: "Travel", 
        description: "Places to go checklist",
        userId: 2,
-       followerIds: [1],
-       pinIds: [2],
       },
     },
     pins: {
