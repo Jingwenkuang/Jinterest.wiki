@@ -6,7 +6,7 @@
 * `POST /api/user` -sign up
 ### `session`
 * `POST /api/session` -log in 
-* `DELETE /api/session -log out 
+* `DELETE /api/session` -log out 
 ### `boards`
 * `GET /api/users/:user_id/boards` -return relevant boards
 * `GET /api/users/:user_id/boards/:id` -return a board 
