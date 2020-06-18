@@ -61,6 +61,20 @@
         followableType: "board",
        },
     },
+    comments: {
+        41: {
+         id:41,
+         userId: 1, 
+         pinId: 11,
+         content: "What a beautiful place!"
+        },
+        42: {
+         id:42,
+         userId: 2, 
+         pinId: 12,
+         content: "That's my dream place"
+        },
+    },
     ui: {
        loading: true/false
     },
