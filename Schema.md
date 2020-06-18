@@ -81,3 +81,15 @@
 * index on `[:followable_type, :followable_id]`
 * belongs_to `:followable, polymorphic: true`
 
+## `comments`
+| column name        | data type          | details  |
+| ------------- |:-------------:| :-----|
+| `id`           | integer|        not null, primary key |
+| `user_id` | integer      |    not null, indexed, foreign key |
+| `pin_id` | integer      |    not null, indexed, foreign key |
+| `content` | text      |    not null |
+| `created_at` | datetime     |    not null |
+| `updated_at` | datetime      |    not null |
+* `user_id` reference `users`
+* `pin_id` references `pins`
+* index on `[:user_id, :pin_id]`
