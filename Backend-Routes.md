@@ -2,17 +2,15 @@
 * `GET / StaticPagesController#root`
 ## API Endpoints
 ### `users`
-* `GET /api/user` -returns the user information of boards, pins and for the User Search feature
-* `POST /api/user` -sign up
+* `GET /api/user/:id` -returns the user information of boards, pins and for the User Search feature
+* `POST /api/users` -create user: sign up
+* `PATCH /api/users/:id` -edit user: edit profile
 ### `session`
-* `POST /api/session` -log in 
-* `DELETE /api/session` -log out 
+* `POST /api/session` -create session: log in 
+* `DELETE /api/session` -delete session: log out 
 ### `boards`
-* `GET /api/users/:user_id/boards` -return relevant boards
-* `GET /api/users/:user_id/boards/:id` -return a board 
-* `POST /api/boards` -create new board 
-* `PATCH /api/boards/:id` -edit a board 
-* `DELETE /api/boards/:id` -delete a board and its dependents
+* `GET /api/boards/:board_id` -return relevant board
+
 ### `pins`
 * `GET /api/pins` -return relevant pins
 * `GET /api/pins/:id` -return a pin 
