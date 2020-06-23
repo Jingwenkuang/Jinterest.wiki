@@ -3,8 +3,8 @@
 | ------------- |:-------------:| :-----|
 | `id`           | integer|        not null, primary key |
 | `username`     | string      |   not null, indexed, unique |
-| `first_name`| string      |    not null, indexed |
-| `last_name` | string      |    not null, indexed |
+| `first_name`| string      |    not null |
+| `last_name` | string      |    not null |
 | `location` | string      |     |
 | `email` | string     |    not null, indexed, unique |
 | `description` | text     |    |
@@ -17,10 +17,7 @@
 * index on `:session_token, unique: true`
 * index on `:first_name`
 * index on `:last_name`
-* has_many `:boards`
-* has_many `:pins`
-* has_many `:follows, as: :followable`
-* has_many `:followers, as: :followable`
+
 
 ## `boards`
 | column name        | data type          | details  |
@@ -43,14 +40,12 @@
 | `id`           | integer|        not null, primary key |
 | `title`     | string      |   not null|
 | `description`| text      |     |
-| `link`| string      |     |
 | `user_id` | integer      |    not null, indexed, foreign key |
 | `created_at` | datetime     |    not null |
 | `updated_at` | datetime      |    not null |
 * `user_id` references `users`
 * index on `:user_id`
-* belongs_to `:user`
-* belongs_to `:board`
+
 
 ## `boards_pins`
 | column name        | data type          | details  |
@@ -63,8 +58,7 @@
 * `pin_id` references `pins`
 * `board_id` references `boards`
 * index on `[:board_id, :pin_id], unique: true`
-* belongs_to `:pin`
-* belongs_to `:board`
+
 
 ## `follows`
 | column name        | data type          | details  |
@@ -76,10 +70,10 @@
 | `created_at` | datetime     |    not null |
 | `updated_at` | datetime      |    not null |
 * `follower_id` reference `users`
-* `followable_id` and `followable_type` references `users`
+* `followable_id` and `followable_type` references `users/boards`
 * index on `:follower_id`
 * index on `[:followable_type, :followable_id]`
-* belongs_to `:followable, polymorphic: true`
+
 
 ## `comments`
 | column name        | data type          | details  |
@@ -92,4 +86,4 @@
 | `updated_at` | datetime      |    not null |
 * `user_id` reference `users`
 * `pin_id` references `pins`
-* index on `[:user_id, :pin_id]`
+* index on `:pin_id`
