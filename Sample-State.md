@@ -10,6 +10,7 @@
        location: "Seattle, WA",
        email: "summer@gmail.com",
        description: "Keep your passion up", 
+       profileUrl: "#",
        } 
      },
      2: {
@@ -20,6 +21,7 @@
        location: "Orlando, FL",
        email: "icecream@gmail.com",
        description: "Everyday is a good day", 
+       profileUrl: "#",
        }          
      },
    },
@@ -36,14 +38,14 @@
         id: 1, 
         title: "fun photos",
         description: "ideas inspiration",
-        link: "#",
+        image_url: "#",
         userId: 1,
        },
       12: {
         id: 1, 
         title: "adventure",
         description: "make the impossible become possible",
-        link: "#",
+        image_url: "#",
         userId: 2,
        },
     },
@@ -77,10 +79,12 @@
     },
     ui: {
        loading: true/false
+       modal: true/false
     },
     errors: {
-       login: ["Invalid username or password"],
+       session: ["Invalid username or password"],
        pinForm: ["Title cannot be blank"],
+       boardForm: ["Title cannot be black"],
     },
     session: {
        currentUserId: 1
