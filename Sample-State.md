@@ -54,13 +54,13 @@
         id: 31,
         followerId: 1,
         followableId: 2,
-        followableType: "user",
+        followableType: "USER",
        },
        32: {
         id: 32,
         followerId: 2,
         followableId: 1,
-        followableType: "board",
+        followableType: "BOARD",
        },
     },
     comments: {
@@ -78,7 +78,7 @@
         },
     },
     ui: {
-       loading: true/false
+       loading: true/false,
        modal: true/false
     },
     errors: {
