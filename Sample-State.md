@@ -79,7 +79,7 @@
     },
     ui: {
        loading: true/false,
-       modal: true/false
+       modal: null
     },
     errors: {
        session: ["Invalid username or password"],
