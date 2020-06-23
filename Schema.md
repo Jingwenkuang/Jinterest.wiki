@@ -30,9 +30,7 @@
 | `updated_at` | datetime      |    not null |
 * `user_id` references `users` 
 * index on `[:user_id, :name], unique: true`
-* belongs_to `:user`
-* has_many `:pins`
-* has_many `:follows, as: :followable`
+
 
 ## `pins`
 | column name        | data type          | details  |
