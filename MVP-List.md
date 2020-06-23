@@ -24,7 +24,7 @@ Jinterest, a Pinterest clone, is a social media application allow users to pin n
 * Logged in users can delete board
 ### 6. Discover feed (07/01/2020, 1.5 days)
 * Home page contains index of Pins
-### 7. Production README (07/02/2020, 1.5 day)
+### 7. Production README (07/02/2020, 1.5 days)
 ### 8. Bonus Features (if time permits): 
 * Notifications
 * Private boards
