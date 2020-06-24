@@ -11,6 +11,7 @@
        email: "summer@gmail.com",
        description: "Keep your passion up", 
        profileUrl: "#",
+       age:'21',
        } 
      },
      2: {
@@ -22,6 +23,7 @@
        email: "icecream@gmail.com",
        description: "Everyday is a good day", 
        profileUrl: "#",
+       age:'22',
        }          
      },
    },
