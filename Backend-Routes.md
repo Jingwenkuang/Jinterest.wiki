@@ -22,4 +22,4 @@
 * `DELETE /api/pins/:id` -delete a pin
 ### `follows`
 * `POST /api/follows` -follow board or user
-* `DELETE /api/follows/:followableId` -unfollow board or user 
+* `DELETE /api/follows/:id` -unfollow board or user 
