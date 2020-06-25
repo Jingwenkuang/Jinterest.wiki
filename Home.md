@@ -1,6 +1,6 @@
 Welcome to the Jinterest wiki!
 # Jinterest Design Documents 
-[Jinterest Live](http://jinterest.live)
+[Jinterest Live](https://jinterest.herokuapp.com/#/)
 * [MVP List](https://github.com/Jingwenkuang/Jinterest/wiki/MVP-List)
 * [Schema](https://github.com/Jingwenkuang/Jinterest/wiki/Schema)
 * [Sample State](https://github.com/Jingwenkuang/Jinterest/wiki/Sample-State)
